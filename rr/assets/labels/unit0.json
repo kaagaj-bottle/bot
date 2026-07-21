@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "crystalmancer_crystal",
+      "points": [
+        [
+          2.5,
+          9.5
+        ],
+        [
+          12.5,
+          22.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\unit0.png",
+  "imageData": null,
+  "imageHeight": 60,
+  "imageWidth": 60
+}

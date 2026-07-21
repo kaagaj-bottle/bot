@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "card_count",
+      "points": [
+        [
+          176.5,
+          442.5
+        ],
+        [
+          285.5,
+          462.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\cards20.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

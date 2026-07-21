@@ -1,0 +1,64 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "pve_modifier_rect",
+      "points": [
+        [
+          123.5,
+          35.5
+        ],
+        [
+          131.5,
+          41.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "pver_modifier1",
+      "points": [
+        [
+          97.5,
+          272.5
+        ],
+        [
+          77.5,
+          291.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "pve_modifier2",
+      "points": [
+        [
+          278.5,
+          267.5
+        ],
+        [
+          300.5,
+          283.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\in_game21.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

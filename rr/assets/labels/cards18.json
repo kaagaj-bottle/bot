@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "legendary_summoning",
+      "points": [
+        [
+          28.5,
+          270.5
+        ],
+        [
+          110.5,
+          488.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\cards18.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

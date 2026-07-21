@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "new_hero_abilities",
+      "points": [
+        [
+          64.5,
+          624.5
+        ],
+        [
+          427.5,
+          643.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\cards13.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

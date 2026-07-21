@@ -1,0 +1,28 @@
+{
+  "version": "5.8.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "evr_back_button",
+      "points": [
+        [
+          24.955752212389427,
+          736.7256637168141
+        ],
+        [
+          63.893805309734546,
+          772.1238938053096
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\everwinning_roulette.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "spell_select",
+      "points": [
+        [
+          213.5,
+          502.5
+        ],
+        [
+          219.5,
+          507.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\dragon3.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

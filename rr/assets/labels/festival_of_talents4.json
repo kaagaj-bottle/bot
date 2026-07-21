@@ -1,0 +1,64 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "more_chips_notif",
+      "points": [
+        [
+          318.5,
+          716.5
+        ],
+        [
+          343.5,
+          737.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "more_chips",
+      "points": [
+        [
+          229.5,
+          745.5
+        ],
+        [
+          251.5,
+          753.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "festive_spin",
+      "points": [
+        [
+          134.5,
+          645.5
+        ],
+        [
+          140.5,
+          650.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\festival_of_talents4.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

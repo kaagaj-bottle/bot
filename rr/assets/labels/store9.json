@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "card_value",
+      "points": [
+        [
+          169.5,
+          295.5
+        ],
+        [
+          324.5,
+          700.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\store9.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

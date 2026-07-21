@@ -1,0 +1,64 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "community_notification_badge",
+      "points": [
+        [
+          417.5,
+          556.5
+        ],
+        [
+          428.5,
+          588.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "knowledge_base_notification_badge",
+      "points": [
+        [
+          417.5,
+          439.5
+        ],
+        [
+          429.5,
+          472.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "settings_notification_badge",
+      "points": [
+        [
+          413.5,
+          496.5
+        ],
+        [
+          435.5,
+          526.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\menu.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

@@ -1,0 +1,100 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "rift",
+      "points": [
+        [
+          78.5,
+          51.5
+        ],
+        [
+          82.5,
+          56.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "last_wing",
+      "points": [
+        [
+          195.5,
+          45.5
+        ],
+        [
+          201.5,
+          43.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "rift_1",
+      "points": [
+        [
+          134.5,
+          558.5
+        ],
+        [
+          142.5,
+          582.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "rift_2",
+      "points": [
+        [
+          174.5,
+          510.5
+        ],
+        [
+          181.5,
+          534.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "rift_3",
+      "points": [
+        [
+          274.5,
+          503.5
+        ],
+        [
+          285.5,
+          511.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\dragon1.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

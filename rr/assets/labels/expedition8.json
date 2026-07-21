@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "add_seeker_compass",
+      "points": [
+        [
+          387.5,
+          582.5
+        ],
+        [
+          415.5,
+          615.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\expedition8.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

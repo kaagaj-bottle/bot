@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "starry_reward",
+      "points": [
+        [
+          113.5,
+          290.5
+        ],
+        [
+          345.5,
+          538.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\festival_of_talents0.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

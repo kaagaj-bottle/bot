@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "perks",
+      "points": [
+        [
+          368.5,
+          668.5
+        ],
+        [
+          373.5,
+          675.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\cards22.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

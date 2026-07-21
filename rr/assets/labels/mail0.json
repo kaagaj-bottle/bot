@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "mail_badges",
+      "points": [
+        [
+          397.5,
+          185.5
+        ],
+        [
+          431.5,
+          650.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\mail0.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

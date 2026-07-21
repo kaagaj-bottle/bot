@@ -1,0 +1,82 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "card_talent_ascend",
+      "points": [
+        [
+          240.5,
+          727.5
+        ],
+        [
+          282.5,
+          751.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "next_card",
+      "points": [
+        [
+          431.5,
+          250.5
+        ],
+        [
+          452.5,
+          285.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "prev_card",
+      "points": [
+        [
+          25.5,
+          248.5
+        ],
+        [
+          45.5,
+          289.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "card_info",
+      "points": [
+        [
+          66.5,
+          727.5
+        ],
+        [
+          102.5,
+          748.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\cards8.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

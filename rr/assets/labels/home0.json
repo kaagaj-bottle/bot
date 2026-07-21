@@ -1,0 +1,190 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "hamburger_menu",
+      "points": [
+        [
+          400.1769911504425,
+          55.30973451327438
+        ],
+        [
+          454.15929203539827,
+          111.06194690265491
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "crystals",
+      "points": [
+        [
+          47.5,
+          13.5
+        ],
+        [
+          130.5,
+          33.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "gold",
+      "points": [
+        [
+          196.5,
+          10.5
+        ],
+        [
+          279.5,
+          32.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "magic_dust",
+      "points": [
+        [
+          344.5,
+          12.5
+        ],
+        [
+          431.5,
+          33.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "expedition_button_home",
+      "points": [
+        [
+          343.53982300884957,
+          51.76991150442482
+        ],
+        [
+          396.63716814159295,
+          111.06194690265491
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "menu_notification_badge",
+      "points": [
+        [
+          440.88495575221236,
+          58.84955752212394
+        ],
+        [
+          447.9646017699115,
+          66.81415929203544
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "quest_roi",
+      "points": [
+        [
+          284.2477876106195,
+          52.65486725663721
+        ],
+        [
+          340.88495575221236,
+          111.9469026548673
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "sp_reward_button",
+      "points": [
+        [
+          292.212389380531,
+          120.79646017699119
+        ],
+        [
+          445.3097345132743,
+          178.31858407079648
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "open_currencies",
+      "points": [
+        [
+          432.45014245014244,
+          11.396011396011396
+        ],
+        [
+          455.8119658119658,
+          29.91452991452991
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "player_id",
+      "points": [
+        [
+          25.5,
+          147.5
+        ],
+        [
+          208.5,
+          174.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\home0.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

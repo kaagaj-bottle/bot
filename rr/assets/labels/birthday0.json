@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "birthday_notif",
+      "points": [
+        [
+          66.5,
+          213.5
+        ],
+        [
+          85.5,
+          231.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\birthday0.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

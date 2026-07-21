@@ -1,0 +1,46 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "quests_notification",
+      "points": [
+        [
+          92.5,
+          699.5
+        ],
+        [
+          479.5,
+          717.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "super_quests",
+      "points": [
+        [
+          253.5,
+          124.5
+        ],
+        [
+          263.5,
+          126.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\quests1.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

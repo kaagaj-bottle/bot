@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "cont_login",
+      "points": [
+        [
+          156.5,
+          68.5
+        ],
+        [
+          170.5,
+          75.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\login5.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

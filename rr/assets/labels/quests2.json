@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "super_quest_2",
+      "points": [
+        [
+          291.5,
+          232.5
+        ],
+        [
+          310.5,
+          254.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\quests2.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

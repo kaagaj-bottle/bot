@@ -1,0 +1,118 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "talent_l1",
+      "points": [
+        [
+          100.5,
+          296.5
+        ],
+        [
+          106.5,
+          300.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "talent_l2",
+      "points": [
+        [
+          104.5,
+          394.5
+        ],
+        [
+          109.5,
+          398.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "talent_l3",
+      "points": [
+        [
+          92.5,
+          477.5
+        ],
+        [
+          97.5,
+          483.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "talent_r1",
+      "points": [
+        [
+          373.5,
+          298.5
+        ],
+        [
+          377.5,
+          304.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "talent_r2",
+      "points": [
+        [
+          372.5,
+          386.5
+        ],
+        [
+          379.5,
+          394.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "talent_r3",
+      "points": [
+        [
+          380.5,
+          474.5
+        ],
+        [
+          375.5,
+          482.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\cards15.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

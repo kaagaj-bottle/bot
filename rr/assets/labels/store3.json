@@ -1,0 +1,46 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "store_unit_level_up",
+      "points": [
+        [
+          203.5,
+          480.5
+        ],
+        [
+          218.5,
+          498.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "store_unit",
+      "points": [
+        [
+          211.5,
+          414.5
+        ],
+        [
+          267.5,
+          474.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\store3.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

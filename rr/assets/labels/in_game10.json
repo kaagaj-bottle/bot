@@ -1,0 +1,46 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "modifier1",
+      "points": [
+        [
+          35.5,
+          19.5
+        ],
+        [
+          60.5,
+          44.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "modifier2",
+      "points": [
+        [
+          80.5,
+          19.5
+        ],
+        [
+          106.5,
+          44.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\in_game10.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

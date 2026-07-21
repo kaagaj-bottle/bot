@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "add_expedition_hero",
+      "points": [
+        [
+          85.5,
+          217.5
+        ],
+        [
+          165.5,
+          293.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\expedition3.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

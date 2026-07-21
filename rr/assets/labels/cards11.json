@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "talent_ascended",
+      "points": [
+        [
+          380.5,
+          10.5
+        ],
+        [
+          472.5,
+          56.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\cards11.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

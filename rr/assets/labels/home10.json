@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "back_top_left",
+      "points": [
+        [
+          22.5,
+          25.5
+        ],
+        [
+          33.5,
+          37.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\home10.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

@@ -1,0 +1,46 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "agree_legal_terms",
+      "points": [
+        [
+          15.5,
+          393.5
+        ],
+        [
+          36.5,
+          415.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "continue_legal_terms",
+      "points": [
+        [
+          112.5,
+          475.5
+        ],
+        [
+          146.5,
+          455.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\legal_info.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

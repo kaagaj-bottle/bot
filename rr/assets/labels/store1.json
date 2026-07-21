@@ -1,0 +1,64 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "store_sales",
+      "points": [
+        [
+          27.5,
+          644.5
+        ],
+        [
+          109.5,
+          691.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "store_primary",
+      "points": [
+        [
+          160.5,
+          645.5
+        ],
+        [
+          240.5,
+          691.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "store_card",
+      "points": [
+        [
+          178.5,
+          345.5
+        ],
+        [
+          302.5,
+          548.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\store1.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

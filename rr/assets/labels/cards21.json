@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "spells",
+      "points": [
+        [
+          252.5,
+          669.5
+        ],
+        [
+          258.5,
+          676.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\cards21.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

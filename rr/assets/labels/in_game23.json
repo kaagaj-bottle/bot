@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "ingame_chat_bubble",
+      "points": [
+        [
+          353.5,
+          683.5
+        ],
+        [
+          410.5,
+          724.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\in_game23.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

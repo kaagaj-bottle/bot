@@ -1,0 +1,46 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "eog_winrate",
+      "points": [
+        [
+          315.17857142857144,
+          677.8571428571428
+        ],
+        [
+          364.1071428571429,
+          700.3571428571428
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "eog_trophy",
+      "points": [
+        [
+          140.17857142857144,
+          677.4999999999999
+        ],
+        [
+          189.46428571428575,
+          699.9999999999999
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\eog0.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

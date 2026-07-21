@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "rift_spell",
+      "points": [
+        [
+          411.5,
+          751.5
+        ],
+        [
+          414.5,
+          753.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\dragon4.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

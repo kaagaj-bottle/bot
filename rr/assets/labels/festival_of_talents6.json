@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "event_card1",
+      "points": [
+        [
+          115.5,
+          504.5
+        ],
+        [
+          133.5,
+          520.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\festival_of_talents6.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

@@ -1,0 +1,49 @@
+site_name: Rush Royale Bot Docs
+theme:
+  name: material
+  palette:
+    # Palette toggle for light mode
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+      primary: light blue
+      accent: white
+
+    # Palette toggle for dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+      primary: blue
+      accent: light blue
+
+repo_url: https://github.com/sandbox-pokhara/rr-bot
+repo_name: sandbox-pokhara/rr-bot
+
+nav:
+  - Home: index.md
+  - About Rush Royale:
+    - Introduction: rush-royale/introduction.md
+  - Local Development: local-development.md
+  - Deployment: deployment.md
+  - Task Recipes: tasks.md
+  - Modules: modules.md
+  - Contributing: contributing.md
+  - Understanding Rush Royale:
+    - Daily Offers: rush-royale/daily-offers.md
+    - PvE Support Bot: rush-royale/pve-support.md
+    - Critical Farm Bot: rush-royale/critical-farm.md
+
+
+extra_css:
+  - stylesheet/extra.css
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - toc:
+      permalink: true
+
+plugins:
+  - search

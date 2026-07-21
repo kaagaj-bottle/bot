@@ -1,0 +1,46 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "eog_crit",
+      "points": [
+        [
+          96.5,
+          636.5
+        ],
+        [
+          166.5,
+          658.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "eog_damage_dealt",
+      "points": [
+        [
+          332.5,
+          415.5
+        ],
+        [
+          427.5,
+          445.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\eog1.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

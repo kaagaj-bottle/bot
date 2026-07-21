@@ -1,0 +1,46 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "accept_legal_info",
+      "points": [
+        [
+          143.5,
+          199.5
+        ],
+        [
+          145.5,
+          202.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "legal_info_cont",
+      "points": [
+        [
+          167.5,
+          223.5
+        ],
+        [
+          189.5,
+          235.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\login4.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

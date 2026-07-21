@@ -1,0 +1,172 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "magic_bells",
+      "points": [
+        [
+          83.3628318584071,
+          81.85840707964607
+        ],
+        [
+          217.87610619469024,
+          102.21238938053102
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "rune_keys",
+      "points": [
+        [
+          292.212389380531,
+          208.4070796460177
+        ],
+        [
+          413.4513274336283,
+          229.64601769911505
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "essence",
+      "points": [
+        [
+          70.08849557522126,
+          267.69911504424783
+        ],
+        [
+          218.76106194690271,
+          287.1681415929204
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "fa_cores",
+      "points": [
+        [
+          32.54032258064518,
+          596.3709677419355
+        ],
+        [
+          95.04032258064518,
+          620.9677419354839
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "mc_cores",
+      "points": [
+        [
+          121.65322580645162,
+          596.7741935483871
+        ],
+        [
+          184.55645161290323,
+          620.9677419354839
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ts_cores",
+      "points": [
+        [
+          209.15322580645162,
+          597.1774193548387
+        ],
+        [
+          273.2661290322581,
+          619.758064516129
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "kl_cores",
+      "points": [
+        [
+          297.4596774193549,
+          597.5806451612904
+        ],
+        [
+          361.1693548387097,
+          620.1612903225806
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "dd_cores",
+      "points": [
+        [
+          384.9596774193549,
+          597.5806451612904
+        ],
+        [
+          449.87903225806457,
+          620.5645161290323
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "currencies_toggle",
+      "points": [
+        [
+          431.6973415132925,
+          12.06543967280159
+        ],
+        [
+          454.8057259713702,
+          33.128834355828175
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\currencies.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

@@ -1,0 +1,28 @@
+{
+  "version": "5.8.3",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "open_clan_chatbox",
+      "points": [
+        [
+          365.66371681415933,
+          646.4601769911504
+        ],
+        [
+          440.0,
+          658.8495575221239
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\clan3.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

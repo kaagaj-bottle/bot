@@ -1,0 +1,64 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "festival_carousel_notif",
+      "points": [
+        [
+          218.5,
+          694.5
+        ],
+        [
+          236.5,
+          711.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "festival_store",
+      "points": [
+        [
+          51.5,
+          710.5
+        ],
+        [
+          62.5,
+          717.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "festive_card_collection",
+      "points": [
+        [
+          362.5,
+          708.5
+        ],
+        [
+          381.5,
+          718.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\festival_of_talents3.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

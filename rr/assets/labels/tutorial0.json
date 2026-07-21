@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "heart1",
+      "points": [
+        [
+          50.5,
+          337.5
+        ],
+        [
+          55.5,
+          340.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\tutorial0.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

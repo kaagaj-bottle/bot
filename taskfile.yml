@@ -1,0 +1,26 @@
+version: "3"
+
+tasks:
+  build:
+    cmds:
+      - uvx --from build --with setuptools pyproject-build --no-isolation --wheel
+
+  publish:
+    cmds:
+      - ssh-publish ubuntu@51.178.66.98 static/rush-royale-bot
+
+  label:
+    cmds:
+      - labelme -o rr\\assets\\labels --nodata rr\\assets\\test_images
+
+  label-ocr:
+    cmds:
+      - uv run python -m hash_ocr.label {{.CLI_ARGS}}
+
+  generate-labels:
+    cmds:
+      - uv run python -m labelme_parse.generator rr\\assets\\labels -o rr\\labels.py
+
+  generate-client:
+    cmds:
+      - oas-client https://rr.sandbox.com.np/api/v1/openapi.json --output-dir rr/rr_manager/

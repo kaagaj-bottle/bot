@@ -1,0 +1,46 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "mygames_docs1",
+      "points": [
+        [
+          169.5,
+          22.5
+        ],
+        [
+          176.5,
+          28.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "mygames_docs2",
+      "points": [
+        [
+          407.5,
+          154.5
+        ],
+        [
+          413.5,
+          161.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\login6.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

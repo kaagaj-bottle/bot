@@ -1,0 +1,46 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "mygames_pass",
+      "points": [
+        [
+          197.5,
+          87.5
+        ],
+        [
+          205.5,
+          91.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "mygame_pass_cont",
+      "points": [
+        [
+          204.5,
+          126.5
+        ],
+        [
+          214.5,
+          160.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\login3.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

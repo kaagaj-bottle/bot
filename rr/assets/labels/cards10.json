@@ -1,0 +1,172 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "division_notification_badge",
+      "points": [
+        [
+          421.5,
+          307.5
+        ],
+        [
+          444.5,
+          329.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "division_button",
+      "points": [
+        [
+          380.5,
+          316.5
+        ],
+        [
+          438.5,
+          371.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "first_card",
+      "points": [
+        [
+          78.5,
+          538.5
+        ],
+        [
+          103.5,
+          573.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "deck_card_1",
+      "points": [
+        [
+          55.5,
+          159.5
+        ],
+        [
+          80.5,
+          176.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "hero",
+      "points": [
+        [
+          158.5,
+          654.5
+        ],
+        [
+          213.5,
+          673.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "deck_card_2",
+      "points": [
+        [
+          141.5,
+          157.5
+        ],
+        [
+          162.5,
+          175.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "deck_card_3",
+      "points": [
+        [
+          225.5,
+          159.5
+        ],
+        [
+          246.5,
+          178.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "deck_card_4",
+      "points": [
+        [
+          314.5,
+          162.5
+        ],
+        [
+          335.5,
+          183.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "deck_card_5",
+      "points": [
+        [
+          402.5,
+          157.5
+        ],
+        [
+          422.5,
+          175.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\cards10.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

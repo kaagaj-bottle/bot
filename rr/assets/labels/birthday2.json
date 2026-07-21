@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "birthday_rewards",
+      "points": [
+        [
+          64.5,
+          773.5
+        ],
+        [
+          460.5,
+          793.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\birthday2.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

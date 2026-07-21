@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "clan_treasure_maps",
+      "points": [
+        [
+          144.5,
+          562.5
+        ],
+        [
+          346.5,
+          674.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\clan0.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

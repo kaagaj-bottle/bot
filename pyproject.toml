@@ -1,0 +1,85 @@
+[build-system]
+requires = ["setuptools>=61.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rush-royale-bot"
+dynamic = ["version"]
+requires-python = ">=3.11"
+authors = [{ name = "Pradish Bijukchhe", email = "pradishbijukchhe@gmail.com" }]
+description = "A rush royale bot"
+readme = "README.md"
+keywords = []
+classifiers = ["Programming Language :: Python :: 3"]
+dependencies = [
+    "bshot",
+    "cachetools",
+    "diff-ocr",
+    "Gooey==1.0.8.1; sys_platform == 'win32'", # to-remove
+    "hash-ocr==2.*",
+    "httpx",
+    "opencv-contrib-python==4.11.0.86",
+    "paramiko",
+    "playwright",
+    "psutil",
+    "pydantic-settings",
+    "pydantic",
+    "PyQt6-Qt6==6.5.3",
+    "PyQt6-sip==13.6.0",
+    "PyQt6==6.5.3",
+    "pyqtgraph",
+    "pytesseract_api",
+    "pytest-playwright==0.4.3",
+    "pywin32; sys_platform == 'win32'",
+    "sentry-sdk",
+    "six",
+    "typeguard",
+    "websocket-client>=1.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "build",
+    "go-task-bin",
+    "labelme-parse<2",
+    "line_profiler",
+    "mkdocs-material",
+    "oas-client",
+    "pre-commit",
+    "pytest",
+    "pytest-cov",
+    "pytest-mock",
+    "setuptools>=61.2",
+    "ssh-publish",
+    "wheel",
+]
+workflow = ["build", "pre-commit", "pytest", "pytest-cov", "pytest-mock"]
+
+[project.urls]
+Homepage = "https://github.com/sandbox-pokhara/rr-bot"
+Issues = "https://github.com/sandbox-pokhara/rr-bot/issues"
+
+[tool.setuptools.package-dir]
+rr = "rr"
+
+[tool.setuptools.dynamic]
+version = { attr = "rr.__version__" }
+
+[tool.ruff.lint]
+select = ["I", "F"] # isort and Pyflakes
+
+[tool.pyright]
+typeCheckingMode = "strict"
+reportUnknownMemberType = false
+reportMissingTypeStubs = false
+reportUnknownVariableType = false
+venvPath = "."
+venv = ".venv"
+include = ["rr"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[[tool.uv.index]]
+name = "private-index"
+url = "https://sandbox1:Iu3vqsvOgHu3Eu5wk3p8NLC2@static.sandbox.com.np/"

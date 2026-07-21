@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "daily_unlock",
+      "points": [
+        [
+          252.5,
+          764.5
+        ],
+        [
+          258.5,
+          767.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\daily_rewards_2.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

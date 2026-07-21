@@ -1,0 +1,21 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+        exclude: ^rr/assets/(labels|ocr_models)/.+$
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.12.8
+    hooks:
+      - id: ruff-check
+        args: [--fix]
+      - id: ruff-format
+  - repo: https://github.com/RobertCraigie/pyright-python
+    rev: v1.1.407
+    hooks:
+      - id: pyright
+        # ignore checks for files that use bshot, pywin32
+        # because github workflow runs on linux
+        # TODO: find a better solution
+        exclude: ^rr/(screen|utils/window_arrangement|window/bluestacks|clone|gui/app).py$

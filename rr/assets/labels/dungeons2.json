@@ -1,0 +1,27 @@
+{
+  "version": "5.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "treasure_maps",
+      "points": [
+        [
+          156.81415929203547,
+          635.3982300884956
+        ],
+        [
+          325.84070796460173,
+          796.4601769911504
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "..\\test_images\\dungeons2.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

@@ -1,0 +1,46 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "reward1",
+      "points": [
+        [
+          154.5,
+          472.5
+        ],
+        [
+          225.5,
+          565.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "reward2",
+      "points": [
+        [
+          254.5,
+          472.5
+        ],
+        [
+          328.5,
+          566.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\home4.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

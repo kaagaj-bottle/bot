@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "back_top_left_1",
+      "points": [
+        [
+          13.5,
+          79.5
+        ],
+        [
+          22.5,
+          90.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\cards19.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

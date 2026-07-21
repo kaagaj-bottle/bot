@@ -1,0 +1,82 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "ally_message",
+      "points": [
+        [
+          359.5,
+          101.5
+        ],
+        [
+          431.5,
+          132.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "open_quick_chat",
+      "points": [
+        [
+          375.5,
+          697.5
+        ],
+        [
+          387.5,
+          704.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "quick_chat_help",
+      "points": [
+        [
+          99.5,
+          577.5
+        ],
+        [
+          110.5,
+          582.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "quick_chat_thanks",
+      "points": [
+        [
+          93.5,
+          531.5
+        ],
+        [
+          102.5,
+          536.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\ally_chat1.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

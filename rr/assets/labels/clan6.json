@@ -1,0 +1,46 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "clan_all_rwds",
+      "points": [
+        [
+          10.5,
+          160.5
+        ],
+        [
+          15.5,
+          164.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "clan_store",
+      "points": [
+        [
+          261.5,
+          32.5
+        ],
+        [
+          272.5,
+          49.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\clan6.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

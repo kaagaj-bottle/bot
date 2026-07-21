@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "leg_reward_1",
+      "points": [
+        [
+          129.5,
+          147.5
+        ],
+        [
+          144.5,
+          177.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\reward_screen3.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

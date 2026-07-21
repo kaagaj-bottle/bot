@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "faction_tutorial_button",
+      "points": [
+        [
+          97.5,
+          709.5
+        ],
+        [
+          177.5,
+          798.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\tutorial3.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

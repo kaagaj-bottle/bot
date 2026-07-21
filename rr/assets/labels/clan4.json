@@ -1,0 +1,64 @@
+{
+  "version": "5.8.3",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "clan_chatbox",
+      "points": [
+        [
+          131.28761061946904,
+          605.4026548672566
+        ],
+        [
+          194.8672566371681,
+          632.3008849557522
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "send_clan_msg",
+      "points": [
+        [
+          438.1333333333333,
+          657.7333333333333
+        ],
+        [
+          417.1333333333333,
+          650.7333333333333
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "close_clan_chatbox",
+      "points": [
+        [
+          394.8672566371681,
+          579.2035398230088
+        ],
+        [
+          460.3539823008849,
+          636.7256637168141
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\clan4.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

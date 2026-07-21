@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "league_reward_notif",
+      "points": [
+        [
+          347.5,
+          277.5
+        ],
+        [
+          369.5,
+          297.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\home2.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

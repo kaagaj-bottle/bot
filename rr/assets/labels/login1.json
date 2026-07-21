@@ -1,0 +1,82 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "mygames_email",
+      "points": [
+        [
+          158.5,
+          71.5
+        ],
+        [
+          215.5,
+          80.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "mygames_email_cont",
+      "points": [
+        [
+          275.5,
+          103.5
+        ],
+        [
+          279.5,
+          108.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "mygame_twitch",
+      "points": [
+        [
+          205.5,
+          179.5
+        ],
+        [
+          213.5,
+          188.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "mygame_x",
+      "points": [
+        [
+          230.5,
+          178.5
+        ],
+        [
+          240.5,
+          189.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\login1.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

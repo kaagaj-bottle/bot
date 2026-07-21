@@ -1,0 +1,46 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "hero_abilities",
+      "points": [
+        [
+          178.5,
+          727.5
+        ],
+        [
+          199.5,
+          747.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "hero_info",
+      "points": [
+        [
+          69.5,
+          732.5
+        ],
+        [
+          89.5,
+          751.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\tutorial4.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

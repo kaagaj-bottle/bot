@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "clan_search",
+      "points": [
+        [
+          409.5,
+          89.5
+        ],
+        [
+          425.5,
+          111.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\clan5.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

@@ -1,0 +1,100 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "dark_domain_faction",
+      "points": [
+        [
+          279.5,
+          605.5
+        ],
+        [
+          300.5,
+          619.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "forest_alliance_faction",
+      "points": [
+        [
+          188.5,
+          604.5
+        ],
+        [
+          201.5,
+          619.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "magic_council_faction",
+      "points": [
+        [
+          320.5,
+          524.5
+        ],
+        [
+          333.5,
+          515.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "kingdom_of_light_faction",
+      "points": [
+        [
+          135.5,
+          521.5
+        ],
+        [
+          155.5,
+          511.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "technogenic_society_faction",
+      "points": [
+        [
+          231.5,
+          519.5
+        ],
+        [
+          244.5,
+          511.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\faction.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

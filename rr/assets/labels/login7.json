@@ -1,0 +1,46 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "acc_stay",
+      "points": [
+        [
+          325.5,
+          362.5
+        ],
+        [
+          344.5,
+          382.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "acc_go",
+      "points": [
+        [
+          324.5,
+          441.5
+        ],
+        [
+          338.5,
+          453.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\login7.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

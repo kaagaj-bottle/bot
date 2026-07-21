@@ -1,0 +1,64 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "pve_wave_vertical",
+      "points": [
+        [
+          25.5,
+          370.5
+        ],
+        [
+          75.5,
+          666.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "pve_wave_horizontal",
+      "points": [
+        [
+          83.5,
+          308.5
+        ],
+        [
+          480.5,
+          399.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "mana_bottle",
+      "points": [
+        [
+          98.5,
+          697.5
+        ],
+        [
+          102.5,
+          699.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\in_game5.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

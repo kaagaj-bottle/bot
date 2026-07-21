@@ -1,0 +1,28 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "festive_store",
+      "points": [
+        [
+          327.5,
+          19.5
+        ],
+        [
+          329.5,
+          20.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\festival_of_talents7.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

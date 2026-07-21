@@ -1,0 +1,46 @@
+{
+  "version": "5.4.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "magic_dust_exchange",
+      "points": [
+        [
+          200.5,
+          220.5
+        ],
+        [
+          285.5,
+          242.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "store_workshop",
+      "points": [
+        [
+          361.5,
+          651.5
+        ],
+        [
+          447.5,
+          680.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\test_images\\store8.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 480
+}

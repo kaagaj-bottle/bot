@@ -1,0 +1,14 @@
+include README.md
+include rr/assets/favicon.ico
+include rr/assets/*.json
+include rr/assets/currency_icons/*.png
+include rr/assets/dungeon_modifiers/*.png
+include rr/assets/ranks60x60/*.png
+include rr/assets/templates/*.png
+include rr/assets/units/*/*.png
+include rr/assets/unit_masks/*.png
+include rr/assets/units50x50/*.png
+include rr/assets/ocr_models/*.json
+include rr/assets/ocr_models/*.png
+include rr/assets/rr_eog_stats/*/*.png
+include rr/assets/card_count/*/*.png
